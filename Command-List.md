@@ -20,3 +20,4 @@
 | reset     | reset              | Resets the configuration file                                       |
 | loop      | loop               | Enable loop mode for playlist                                       |
 | rng       | rng [max]          | Displays a random number between 0 and MAX                          |
+| hsgtf     | hsgtf              | Make a "Has science got to far" meme from the last image posted     |
