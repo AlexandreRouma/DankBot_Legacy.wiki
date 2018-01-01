@@ -5,6 +5,7 @@
 | calc      | calc [formula]     | Use the bot as a calculator [NOT IMPLEMENTED YET]                   |
 | help      | help               | Sends this to the user typing this command                          |
 | rng       | rng [max]          | Displays a random number between 0 and MAX                          |
+| pi        | pi                 | Displays 2000 decimals of PI                                        |
 
 ## Administration Commands
 |   Name    |       Usage        |                             Desciption                              |
@@ -40,6 +41,7 @@
 | wth       | wth                | Make a "Worst than hitler" meme from last image posted              |
 | usoab     | usoab              | Make a "Ugly son of a bitch" meme from last image posted            |
 | suicide   | suicide            | Sends back a nooseguy picture                                       |
+| avatar    | avatar             | Gets the avatar from a user                                         |
 
 ## Joke Commands
 |   Name    |       Usage        |                             Desciption                              |
