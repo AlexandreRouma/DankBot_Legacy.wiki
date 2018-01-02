@@ -42,6 +42,7 @@
 | usoab     | usoab              | Make a "Ugly son of a bitch" meme from last image posted            |
 | suicide   | suicide            | Sends back a nooseguy picture                                       |
 | avatar    | avatar             | Gets the avatar from a user                                         |
+| wtf       | wtf                | Sends back the Jackie Chan WTF meme                                 |
 
 ## Joke Commands
 |   Name    |       Usage        |                             Desciption                              |
