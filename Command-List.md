@@ -16,6 +16,7 @@
 | reload    | reload             | Reload the config file                                              |
 | reset     | reset              | Resets the configuration file                                       |
 | ping      | ping               | Executing this command will ask the bot to respond with a message   |
+| dumproles | dumproles          | Dumps the name and ID of all the roles of the server                |
 
 ## Search Commands
 |   Name    |       Usage        |                             Desciption                              |
