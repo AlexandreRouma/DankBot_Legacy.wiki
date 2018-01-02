@@ -8,15 +8,15 @@
 | pi        | pi                 | Displays 2000 decimals of PI                                        |
 
 ## Administration Commands
-|   Name    |       Usage        |                             Desciption                              |
-|-----------|--------------------|---------------------------------------------------------------------|
-| stop      | stop               | Shutdown the bot                                                    |
-| setprefix | setprefix [prefix] | Set the prefix for the bot to use                                   |
-| setgame   | setgame            | Set the name of the game the bot is playing                         |
-| reload    | reload             | Reload the config file                                              |
-| reset     | reset              | Resets the configuration file                                       |
-| ping      | ping               | Executing this command will ask the bot to respond with a message   |
-| dumproles | dumproles          | Dumps the name and ID of all the roles of the server                |
+|   Name    |       Usage        |                             Desciption                              | Requires Permission|
+|-----------|--------------------|---------------------------------------------------------------------|-----------|
+| stop      | stop               | Shutdown the bot                                                    |    YES    |
+| setprefix | setprefix [prefix] | Set the prefix for the bot to use                                   |    YES    |
+| setgame   | setgame            | Set the name of the game the bot is playing                         |    YES    |
+| reload    | reload             | Reload the config file                                              |    YES    |
+| reset     | reset              | Resets the configuration file                                       |    YES    |
+| ping      | ping               | Executing this command will ask the bot to respond with a message   |    NO     |
+| dumproles | dumproles          | Dumps the name and ID of all the roles of the server                |    NO     |
 
 ## Search Commands
 |   Name    |       Usage        |                             Desciption                              |
