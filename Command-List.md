@@ -1,11 +1,11 @@
 ## Miscellaneous Commands
-|   Name    |       Usage        |                             Desciption                              |
-|-----------|--------------------|---------------------------------------------------------------------|
-| say       | say [message]      | The bot will send back the message sent to him                      |
-| calc      | calc [formula]     | Use the bot as a calculator [NOT IMPLEMENTED YET]                   |
-| help      | help               | Sends this to the user typing this command                          |
-| rng       | rng [max]          | Displays a random number between 0 and MAX                          |
-| pi        | pi                 | Displays 2000 decimals of PI                                        |
+|   Name    |  Alt  |       Usage        |                             Desciption                              |
+|-----------|-------|--------------------|---------------------------------------------------------------------|
+| say       | -     | say [message]      | The bot will send back the message sent to him                      |
+| calc      | -     | calc [formula]     | Use the bot as a calculator [NOT IMPLEMENTED YET]                   |
+| help      | -     | help               | Sends this to the user typing this command                          |
+| rng       | -     | rng [max]          | Displays a random number between 0 and MAX                          |
+| pi        | -     | pi                 | Displays 2000 decimals of PI                                        |
 
 ## Administration Commands
 |   Name    |       Usage        |                             Desciption                              | Requires Permission|
