@@ -36,16 +36,16 @@
 | soundeffect | se    | soundeffect [sound effect] | Play a sound effect (See sound effect list)                         |
 
 ## Image Commands
-|   Name    |       Usage        |                             Desciption                              |
-|-----------|--------------------|---------------------------------------------------------------------|
-| hsgtf     | hsgtf              | Make a "Has science got to far" meme from the last image posted     |
-| wth       | wth                | Make a "Worst than hitler" meme from last image posted              |
-| usoab     | usoab              | Make a "Ugly son of a bitch" meme from last image posted            |
-| suicide   | suicide            | Sends back a nooseguy picture                                       |
-| avatar    | avatar             | Gets the avatar from a user                                         |
-| wtf       | wtf                | Sends back the Jackie Chan WTF meme                                 |
+|   Name    |  Alt  |       Usage        |                             Desciption                              |
+|-----------|-------|--------------------|---------------------------------------------------------------------|
+| hsgtf     | -     | hsgtf              | Make a "Has science got to far" meme from the last image posted     |
+| wth       | -     | wth                | Make a "Worst than hitler" meme from last image posted              |
+| usoab     | -     | usoab              | Make a "Ugly son of a bitch" meme from last image posted            |
+| suicide   | -     | suicide            | Sends back a nooseguy picture                                       |
+| avatar    | -     | avatar             | Gets the avatar from a user                                         |
+| wtf       | -     | wtf                | Sends back the Jackie Chan WTF meme                                 |
 
 ## Joke Commands
-|   Name    |       Usage        |                             Desciption                              |
-|-----------|--------------------|---------------------------------------------------------------------|
-| penis     | penis [username]   | Print the length of the penis of a user                             |
+|   Name    |  Alt  |       Usage        |                             Desciption                              |
+|-----------|-------|--------------------|---------------------------------------------------------------------|
+| penis     | -     | penis [username]   | Print the length of the penis of a user                             |
