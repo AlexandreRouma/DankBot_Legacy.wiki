@@ -19,21 +19,21 @@
 | dumproles | -     | dumproles          | Dumps the name and ID of all the roles of the server                |    NO     |
 
 ## Search Commands
-|   Name    |       Usage        |                             Desciption                              |
-|-----------|--------------------|---------------------------------------------------------------------|
-| google    | google [search]    | Get the link of the google search                                   |
-| yt        | yt                 | Search for a youtube video and back the URL                         |
+|   Name    |  Alt  |       Usage        |                             Desciption                              |
+|-----------|-------|--------------------|---------------------------------------------------------------------|
+| google    | g     | google [search]    | Get the link of the google search                                   |
+| youtube   | yt    | youtube            | Search for a youtube video and back the URL                         |
 
 
 ## Audio Commands
-|   Name    |       Usage        |                             Desciption                              |
-|-----------|--------------------|---------------------------------------------------------------------|
-| play      | play [song]        | Plays the song at the youtube URL or search for the song on youtube |
-| skip      | skip               | Skips the song currently playing                                    |
-| remove    | remove             | Remove a song from the playlist                                     |
-| playlist  | playlist           | List all the songs in the playlist                                  |
-| loop      | loop               | Enable loop mode for playlist                                       |
-| se        | se [sound effect]  | Play a sound effect (See sound effect list)                         |
+|    Name     |  Alt  |           Usage            |                             Desciption                              |
+|-------------|-------|----------------------------|---------------------------------------------------------------------|
+| play        | -     | play [song]                | Plays the song at the youtube URL or search for the song on youtube |
+| skip        | -     | skip                       | Skips the song currently playing                                    |
+| remove      | -     | remove                     | Remove a song from the playlist                                     |
+| playlist    | -     | playlist                   | List all the songs in the playlist                                  |
+| loop        | -     | loop                       | Enable loop mode for playlist                                       |
+| soundeffect | se    | soundeffect [sound effect] | Play a sound effect (See sound effect list)                         |
 
 ## Image Commands
 |   Name    |       Usage        |                             Desciption                              |
