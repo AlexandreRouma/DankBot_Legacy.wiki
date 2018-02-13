@@ -49,3 +49,4 @@
 |   Name    |  Alt  |       Usage        |                             Desciption                              |
 |-----------|-------|--------------------|---------------------------------------------------------------------|
 | penis     | -     | penis [username]   | Print the length of the penis of a user                             |
+| why       | -     | why                | Responds with a random "Because..." answer                          |
