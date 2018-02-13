@@ -19,7 +19,7 @@
 | reset     | -     | reset              | Resets the configuration file                                       |    YES    |
 | ping      | -     | ping               | Executing this command will ask the bot to respond with a message   |    NO     |
 | dumproles | -     | dumproles          | Dumps the name and ID of all the roles of the server                |    NO     |
-
+| userinfo  | -     | userinfo [user]    | Shows info about the user                                           |    NO     |
 ## Search Commands
 |   Name    |  Alt  |       Usage        |                             Desciption                              |
 |-----------|-------|--------------------|---------------------------------------------------------------------|
