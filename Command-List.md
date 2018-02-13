@@ -6,6 +6,8 @@
 | help      | -     | help               | Sends this to the user typing this command                          |
 | rng       | -     | rng [max]          | Displays a random number between 0 and MAX                          |
 | pi        | -     | pi                 | Displays 2000 decimals of PI                                        |
+| b64encode | b64e  | b64encode [string] | Encodes a string in base 64                                         |
+| b64decode | b64d  | b64decode [string] | Decodes a string from base 64                                       |
 
 ## Administration Commands
 |   Name    |  Alt  |       Usage        |                             Desciption                              | Requires Permission|
