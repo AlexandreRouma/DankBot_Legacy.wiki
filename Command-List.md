@@ -1,36 +1,3 @@
-|Name        |Alias|Usage              |Description |
-|------------|-----|-------------------|------------|
-|SAY         |-    |say [text]         |Say the entered text|
-|CALCULATE   |CALC |calculate [exp]    |Evaluate a math expression|
-|HELP        |-    |help [command]     |Get help for of command. If now command enter, gives the github wiki link.|
-|PING        |-    |ping               |Get the bot ping|
-|LONELY      |-    |lonely             |Say @everyone|
-|DISPENSED   |-    |dispensed          |Change @TheDispenser's nickname to a random german insult|
-|BASE64ENCODE|B64E |base64encode [text]|Encode text to base64|
-|BASE64DECODE|B64D |base64decode [text]|Decode base64 back to text|
-|RANDOM      |RND  |random [max]       |Choose a nomber randomly between 0 and max|
-|AESTHETICS  |AES  |aesthetics [text]  |Change text to look ａｅｓｔｈｅｔｉｃｓ|
-|MOCK        |-    |mock [text]        |Change random letters to uppercase|
-|LEET        |-    |leet [text]        |Translate text to 1337 5p34k|
-|PLAY        |-    |play [url/search]  |Play a youtube video in the vocal channel you're in|
-|PAUSE       |-    |pause              |Pause the currently playing song|
-|RESUME      |-    |resume             |Resume the currently playing song|
-|STOP        |-    |stop               |Stop playing a song and quit audio channel (need vote if not bot admin)|
-|SKIP        |-    |skip               |Skip the currently playing song (need vote if not bot admin)|
-|LOOP        |-    |loop               |Loop the playlist|
-|PLAYLIST    |PL   |playlist           |Get the current playlist|
-|SOUNDEFFECT |SE   |soundeffect [name] |Play a sound effect in the vocal channel you're in|
-|REMOVE      |RM   |loop               |Remove a song from the playlist|
-|DUMPROLES   |-    |dumproles          |Dump all roles on the server|
-|SETPREFIX   |-    |setprefix [prefix] |Set the bot prefix|
-|SETGAME     |-    |setgame [game]     |Set the 'playing' text|
-|RELOAD      |-    |reload             |reload the config file|
-|AVATAR      |-    |avatar [user]      |Get the avatar from a user|
-|USERINFO    |-    |userinfo [user]    |Get info for a user|
-|QRCODE      |QR   |qr [text]          |Create a qr code that contains a certain text|
-|URBAN       |URB  |urban [word]       |Search a word on urban dictionaries (use '-r-' for random word)|
-|IMAGE       |IMG  |image [search]     |Search on Google Images|
-
 ## Miscellaneous Commands
 |   Name    |  Alt  |       Usage        |                             Desciption                              |
 |-----------|-------|--------------------|---------------------------------------------------------------------|
